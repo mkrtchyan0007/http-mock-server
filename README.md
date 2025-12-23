@@ -7,7 +7,7 @@
 ```go
 package main
 
-import "github.com/<your-username>/http-mock-server/httpmock"
+import "github.com/mkrtchyan0007/http-mock-server/httpmock"
 
 func main() {
     httpmock.Start(8080)
